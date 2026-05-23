@@ -1,0 +1,19 @@
+
+CLINICAL PATHWAY ANALYSIS REPORT
+==================================
+Dataset: MIMIC-III Demo (PhysioNet)
+Total patients: 129
+
+KEY METRICS
+-----------
+Avg length of stay:    8.8 days
+Median LOS:            6.0 days
+Discharged home:       24.0%
+Mortality rate:        31.0%
+ICU admission rate:    100.0%
+
+INSIGHTS
+--------
+- Emergency admissions (n=81) had shorter avg LOS (7.6d) vs Transfers (10.8d)
+- 13.2% of patients were long-stay (>14 days), mostly in Medical & Surgical ICU
+- High mortality rate (31%) reflects ICU-only dataset complexity
